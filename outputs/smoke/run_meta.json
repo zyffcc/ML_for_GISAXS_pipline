@@ -1,0 +1,51 @@
+{
+  "hr_grid_size": 20,
+  "load_hr": {
+    "params": {
+      "size": 20,
+      "H": 128,
+      "W": 128,
+      "synth_seed": 42
+    },
+    "duration_s": 0.908,
+    "cached": false
+  },
+  "num_samples": 16,
+  "mix": {
+    "params": {
+      "num_samples": 16,
+      "components": 3,
+      "size": 20,
+      "H": 128,
+      "W": 128,
+      "seed": 123
+    },
+    "duration_s": 0.088,
+    "cached": false
+  },
+  "pre": {
+    "params": {
+      "snr_min": 30,
+      "snr_max": 90,
+      "log_normalize": true,
+      "crop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed": 7
+    },
+    "duration_s": 0.057,
+    "cached": false
+  },
+  "add_qr0": {
+    "params": {
+      "target": "patterns_preprocessed",
+      "amplitude": 0.15,
+      "sigma_px": 2.0
+    },
+    "duration_s": 0.051,
+    "cached": false
+  }
+}
